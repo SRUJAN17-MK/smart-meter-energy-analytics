@@ -1,0 +1,7 @@
+consumer_type,load_tier,reading_count,total_tier_kw,avg_kw
+Commercial,MEDIUM,63196,415903.02,6.58
+Commercial,LOW,33046,129101.17,3.91
+Industrial,MEDIUM,44840,658435.24,14.68
+Industrial,LOW,616,2184.2,3.55
+Industrial,HIGH,427,11361.25,26.61
+Residential,LOW,350410,592994.22,1.69

@@ -1,0 +1,6 @@
+region,substation_id,grid_capacity_mw,climate_zone,operator,readings,total_power_kw,avg_power_kw
+Central,SUB-C-05,980.0,Continental,Central Grid Hub,102375,386665.3,3.78
+South,SUB-S-02,1100.0,Tropical,Southern Energy Corp,98078,371075.02,3.78
+North,SUB-N-01,850.0,Temperate,Northern Power Grid,99698,363489.56,3.65
+East,SUB-E-03,620.0,Humid,Eastern Transmission,92106,345654.17,3.75
+West,SUB-W-04,1350.0,Arid,Western Power System,100278,343095.04,3.42

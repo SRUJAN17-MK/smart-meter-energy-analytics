@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  hadoop-pig-node:
+    image: bde2020/hadoop-namenode:2.0.0-hadoop3.2.1-java8
+    container_name: bdt-hadoop-pig
+    hostname: hadoop-master
+    ports:
+      - "9870:9870"   # HDFS NameNode Web UI
+      - "9000:9000"   # HDFS IPC
+      - "8088:8088"   # YARN ResourceManager Web UI
+    environment:
+      - CLUSTER_NAME=bdt-energy-grid
+      - CORE_CONF_fs_defaultFS=hdfs://hadoop-master:9000
+      - HDFS_CONF_dfs_replication=1
+    volumes:
+      - ./data:/data
+      - ./pig_scripts:/pig_scripts
+      - ./output:/output
+      - ./udf:/udf
+      - ./load_hdfs.sh:/load_hdfs.sh
+      - ./run_all.sh:/run_all.sh
+    networks:
+      - hadoop-net
+
+networks:
+  hadoop-net:
+    driver: bridge

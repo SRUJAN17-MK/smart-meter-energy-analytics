@@ -1,0 +1,52 @@
+{
+  "cluster_id": "SIM-BDT-HDFS-GRID-2026",
+  "namenode": "hdfs://namenode01.grid.local:9000",
+  "default_block_size_mb": 64,
+  "default_replication": 3,
+  "datanodes": [
+    {
+      "id": "DN-01",
+      "rack": "/rack-alpha",
+      "status": "ONLINE",
+      "capacity_gb": 500,
+      "used_mb": 120
+    },
+    {
+      "id": "DN-02",
+      "rack": "/rack-alpha",
+      "status": "ONLINE",
+      "capacity_gb": 500,
+      "used_mb": 115
+    },
+    {
+      "id": "DN-03",
+      "rack": "/rack-beta",
+      "status": "ONLINE",
+      "capacity_gb": 500,
+      "used_mb": 118
+    }
+  ],
+  "files": {
+    "energy_consumption_sample.csv": {
+      "hdfs_uri": "/user/bdt/energy_data/energy_consumption_sample.csv",
+      "local_simulated_path": "C:\\Users\\Srujan\\Desktop\\big data\\hdfs_storage\\energy_consumption_sample.csv",
+      "size_bytes": 30860,
+      "size_kb": 30.14,
+      "replication": 3,
+      "blocks": [
+        {
+          "block_id": "blk_1092837482_0001",
+          "size_bytes": 30860,
+          "replicas": [
+            "DN-01",
+            "DN-02",
+            "DN-03"
+          ]
+        }
+      ],
+      "owner": "hadoop:bdt_group",
+      "permissions": "rw-r--r-- (644)",
+      "uploaded_at": "2026-11-29 14:34:39"
+    }
+  }
+}

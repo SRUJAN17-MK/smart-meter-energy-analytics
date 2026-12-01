@@ -1,0 +1,6 @@
+region,substation_id,grid_capacity_mw,climate_zone,operator
+North,SUB-N-01,850.0,Temperate,Northern Power Grid
+South,SUB-S-02,1100.0,Tropical,Southern Energy Corp
+East,SUB-E-03,620.0,Humid,Eastern Transmission
+West,SUB-W-04,1350.0,Arid,Western Power System
+Central,SUB-C-05,980.0,Continental,Central Grid Hub
